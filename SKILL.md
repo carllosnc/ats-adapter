@@ -1,6 +1,10 @@
 ---
 name: ats-adapter
 description: Review, score, and rewrite resumes to pass Applicant Tracking Systems (ATS) and match a target job description. Use when the user wants to tailor a resume for a job posting, check ATS compatibility, fix formatting/parsing issues, or optimize keywords.
+license: MIT
+metadata:
+  author: carllosnc
+  version: "1.1.0"
 ---
 
 # ATS Adapter
@@ -46,6 +50,8 @@ Produce a clean, single-column, ATS-safe rewrite tailored to the job description
 - Use **standard section headers**: `Summary`, `Work Experience`, `Skills`, `Education`.
 - Standardize all dates to `Month Year` (e.g., `Jan 2020 - Mar 2023` or `Jan 2023 - Present`).
 - Naturally weave **25–35 exact keywords** from the job description into the summary, experience bullets, and skills section—never invent experience or stuff keywords.
+- Pair acronyms with full terms on first use: `Full Term (ACRONYM)` (e.g., `Search Engine Optimization (SEO)`).
+- **No unnecessary or fabricated metrics**: Only include numbers/percentages that the candidate actually provided. Never invent arbitrary stats like "improved X by 50%" or "reduced Y by 45%" just to pad bullets.
 - Keep formatting plain and clean (no tables, columns, or decorative symbols).
 
 ### 4. Deliver & Advise

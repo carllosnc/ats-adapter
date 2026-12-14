@@ -28,9 +28,14 @@ Distilled from real-world ATS parsing tests across Workday, Greenhouse, Lever, i
    - Pick one format and use it everywhere.
    - `Month Year` (e.g., `Jan 2020 - Mar 2023`) parses most reliably. Mixing formats (`Jan 2019`, `2019-01`, `January '19`) causes ATS systems to miscalculate total years of experience.
 
-6. **File format.**
+6. **File format & naming.**
    - **`.docx`** is the safest, most reliably parsed format across all major ATS platforms.
    - Use **`.pdf`** only when the application explicitly requests it (and ensure it is a text-based PDF exported from a word processor, never a scanned image).
+   - Name the file cleanly: `Firstname-Lastname-Resume.docx` (no spaces, special characters, or `_v3_FINAL` tags).
+
+7. **Acronyms & honest metrics.**
+   - **Acronyms:** Introduce key terms as `Full Term (ACRONYM)` on first use (e.g., `Amazon Web Services (AWS)`).
+   - **No unnecessary or fabricated measurements:** Only use real numbers provided by the candidate. Avoid inventing arbitrary percentages (e.g., "50% of this", "45% of that") to pad bullet points.
 
 ## Quick-Fix Checklist
 
